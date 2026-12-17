@@ -21,7 +21,10 @@ import hmac
 import struct
 import ast
 import operator
+import urllib3
 
+# 屏蔽关闭校验后控制台刷屏的 InsecureRequestWarning 警告
+urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
 # 自定义异常类
 class CaptchaError(Exception):
